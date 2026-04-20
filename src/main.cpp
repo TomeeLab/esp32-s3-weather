@@ -5,7 +5,6 @@
 #include <WiFiMulti.h>
 #include <HTTPClient.h>
 #include <ArduinoJson.h>
-
 WiFiMulti wifiMulti;
 
 // --- DÁTA ---
@@ -20,7 +19,7 @@ float forecastWindDir[3] = {270, 270, 270};
 unsigned long lastWeather = 0;
 
 // =============================================================
-// LGFX
+// LGFX - test
 // =============================================================
 class LGFX : public lgfx::LGFX_Device {
 lgfx::Panel_ST7789 _panel;
