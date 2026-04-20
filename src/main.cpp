@@ -19,7 +19,7 @@ float forecastWindDir[3] = {270, 270, 270};
 unsigned long lastWeather = 0;
 
 // =============================================================
-// LGFX - test
+// LGFX
 // =============================================================
 class LGFX : public lgfx::LGFX_Device {
 lgfx::Panel_ST7789 _panel;
